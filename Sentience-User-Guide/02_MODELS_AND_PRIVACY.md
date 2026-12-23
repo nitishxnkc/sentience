@@ -1,4 +1,4 @@
-[User guide](USER_GUIDE.md) / 2
+[User guide](00_START_HERE.md) / 2
 
 # Models, routing and Sentinel
 
@@ -140,10 +140,10 @@ Type `routing` to open the menu or use a direct command.
 
 **Keyboard alternatives** — At the provider type or route slot prompt, `2` means Local Runtime in `model add` but `1` means Local Models in `routing add`. Both local prompts also accept `local` or `l`. At the policy prompt `h` means Manual Choice, `l` means Strict Local, and `o` or `online-only` means Online Only. For candidate order, `2,1,2` keeps 2 then 1 once each. A number outside the displayed range rejects the selection.
 
-**Example for PDF search** — Register a server that offers embeddings. Use `routing add` → `4` → `1` → the embedding model's displayed number. Use `routing edit` → `4` → `2` to keep embedding local. Check both Chat and Embedding rows. Follow the [PDF exercise](CHAT_AND_FILES.md#ask-questions-about-a-pdf).
+**Example for PDF search** — Register a server that offers embeddings. Use `routing add` → `4` → `1` → the embedding model's displayed number. Use `routing edit` → `4` → `2` to keep embedding local. Check both Chat and Embedding rows. Follow the [PDF exercise](03_CHAT_AND_FILES.md#ask-questions-about-a-pdf).
 
 ### Remove a route without deleting a provider
 
 For example, to retire an online Code fallback, enter `routing remove` → `3` → `2`. Check `routing list` for an empty online column and the retained local candidates. At the final selection `3`, `all` or `reset` clears both lists and returns the task to Manual Choice. Changes take effect on selection. Use `back` to cancel before that step.
 
-[Next · Conversations and files](CHAT_AND_FILES.md)
+[Previous · Getting started](01_GETTING_STARTED.md) · [Next · Conversations and files](03_CHAT_AND_FILES.md)

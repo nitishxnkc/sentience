@@ -1,4 +1,4 @@
-[User guide](USER_GUIDE.md) / 3
+[User guide](00_START_HERE.md) / 3
 
 # Conversations and files
 
@@ -8,11 +8,11 @@ At `sentience >` type `agent`. Choose **`2`, `new` or `create`** to create a cha
 
 1. **Name** — Use a recognizable name such as `Release notes review`. Enter accepts a generated name.
 2. **Modes** — Enter `1` Chat, `2` Reasoning, `3` Code or `4` Embedding. Combine choices with commas, for example `1,3` or `chat,code`. Enter defaults to Chat. Include at least one conversational mode. Embedding alone cannot answer.
-3. **Workspace** — Choose `1` for an existing folder path, `2` for a picker or `3` for none. With a folder, answer Read and Write separately. For read-only use `y` then `n`. Check [Archive permissions](ACTIVITY_AND_ACCESS.md#archive) separately.
+3. **Workspace** — Choose `1` for an existing folder path, `2` for a picker or `3` for none. With a folder, answer Read and Write separately. For read-only use `y` then `n`. Check [Archive permissions](04_ACTIVITY_AND_ACCESS.md#archive) separately.
 4. **Starting model** — Only enabled conversational modes with assigned candidates are offered. Pick a mode and a model if asked. Enter accepts the first choice. Sentience automatically uses a sole candidate and attempts to restore the saved selection on resume.
 5. **Conversation** — Send a message with Enter. Inspect `/box` before sharing data. A saved conversation can include past messages, active skills, attached text, retrieved passages and information returned by tools.
 
-If no eligible model appears, return home and configure [routing](MODELS_AND_PRIVACY.md#routing). To use a task you left out when creating a chat, start a new one with that mode enabled.
+If no eligible model appears, return home and configure [routing](02_MODELS_AND_PRIVACY.md#routing). To use a task you left out when creating a chat, start a new one with that mode enabled.
 
 ![New chat name, Chat mode, no workspace and preferred model prompt](screenshots/linux-new-chat.png)
 
@@ -157,7 +157,7 @@ There is also a **shared 100,000-character budget** for full-file content per re
 
 ## Ask questions about a PDF
 
-1. Verify a conversational route and an [embedding route](MODELS_AND_PRIVACY.md#routing). Indexing sends extracted passages to the embedding service. Check that destination before adding the PDF.
+1. Verify a conversational route and an [embedding route](02_MODELS_AND_PRIVACY.md#routing). Indexing sends extracted passages to the embedding service. Check that destination before adding the PDF.
 2. In chat enter `/add` → `2` and supply the PDF path. Text extraction can use OCR for scanned pages. Check the reported passage count and embedding model.
 3. Type `/files` and look for **PDF retrieval**. Ask a specific question, for example “In the refund policy PDF, what is the deadline for a damaged item? Give the page and quote the clause.”
 4. Compare the answer with the original page. Retrieval ranks passages against the question and includes up to five matches within a 12,000-character result. A missed clause can change the answer. Ask separate questions about individual sections.
@@ -197,4 +197,4 @@ Choose `4` to cancel. Choosing `3` when a workspace exists clears the conversati
 
 Detaching a document or clearing the chat workspace leaves the original disk file in place. Start another chat if the original history matters.
 
-[Next · Activity and access](ACTIVITY_AND_ACCESS.md)
+[Previous · Models, routing and Sentinel](02_MODELS_AND_PRIVACY.md) · [Next · Activity and access](04_ACTIVITY_AND_ACCESS.md)

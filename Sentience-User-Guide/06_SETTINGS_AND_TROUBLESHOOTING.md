@@ -1,4 +1,4 @@
-[User guide](USER_GUIDE.md) / 6
+[User guide](00_START_HERE.md) / 6
 
 # Settings, terminal and troubleshooting
 
@@ -14,7 +14,7 @@ If the daemon shows Off, option `3` offers to turn it on.
 | `settings retention` | `2`, `days` | Enter a positive whole number such as `30`. The default is 45 days. Read the retention limits below. |
 | `settings daemon` | `3`, `daemon on`, `daemon off` | Read the proposed action, then confirm with `y` or decline with `n`. All aliases open the same toggle. |
 | `settings terminal` | `4`, `shell`, `terminal shell` | Choose a shell, then accept the detected path or provide its executable path. Test it with `terminal`. |
-| `settings window` | `5`, `tracker`, `wayland`, `lg` | View the platform-specific [window tracking guide](ACTIVITY_AND_ACCESS.md#platform-setup). |
+| `settings window` | `5`, `tracker`, `wayland`, `lg` | View the platform-specific [window tracking guide](04_ACTIVITY_AND_ACCESS.md#platform-setup). |
 | `settings reset` | `6`, `reset db`, `wipe` | Open the [full reset confirmation](#reset-and-removal). |
 
 **Editor** — Sentience checks the saved command, then the `EDITOR` environment variable, then `notepad.exe` on Windows or `nano` on Linux. Verify the command in a normal shell if editing fails. Save and close the correct file before returning to Sentience. GUI editors may need a wait option.
@@ -161,7 +161,7 @@ Reset is neither an uninstaller nor a secure erase. Settings, skill files, exter
 
 | Symptom | Checks in order |
 |---|---|
-| `sentience` is unknown | Open a fresh terminal. Try the [direct launcher](GETTING_STARTED.md#install-for-your-user-account). A source install uses the environment executable. |
+| `sentience` is unknown | Open a fresh terminal. Try the [direct launcher](01_GETTING_STARTED.md#install-for-your-user-account). A source install uses the environment executable. |
 | Installer rejects Python or pip cannot find a compatible wheel | Verify 64-bit CPython 3.13.x with the platform check. Confirm Git and venv availability. Run `python -m pip check` with the environment's own Python. |
 | Startup works but no chat opens | Check `model list` for a model, `routing list` for its task and scope, then the modes selected in `agent`. |
 | No models found or connection refused | Start the runtime, load a model, verify port and base URL. Re-register carefully because same-name providers are replaced. |
@@ -179,4 +179,4 @@ Reset is neither an uninstaller nor a secure erase. Settings, skill files, exter
 
 When reporting a problem, include platform, Python version, Sentience revision, menu choices, expected result and a redacted error. Replace real paths, account names, keys, document text and window titles with examples. Include the smallest sequence that reproduces the problem.
 
-[Return to the command reference](USER_GUIDE.md#main-command-reference)
+[Previous · Skills, Boss and connectors](05_SKILLS_AND_CONNECTORS.md) · [Return to the command reference](00_START_HERE.md#main-command-reference)

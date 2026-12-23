@@ -1,4 +1,4 @@
-[User guide](USER_GUIDE.md) / 1
+[User guide](00_START_HERE.md) / 1
 
 # Getting started
 
@@ -98,7 +98,7 @@ The editable install uses files from this checkout. The `dev` extra includes tes
 
 *Linux demo 03:13 - The recording shows an online Groq provider. For the local exercise below, look for your own runtime and model IDs in the same list.*
 
-**Goal** — Get one answer without giving the model a new workspace, attachment or connector. This example assumes a local Ollama server already has a chat model. For another server or a cloud key use [provider setup](MODELS_AND_PRIVACY.md#providers).
+**Goal** — Get one answer without giving the model a new workspace, attachment or connector. This example assumes a local Ollama server already has a chat model. For another server or a cloud key use [provider setup](02_MODELS_AND_PRIVACY.md#providers).
 
 1. **Check startup.** At `sentience >` type `help`. Expect a command list. Open `settings` to review the daemon status. If you want monitoring off, use option `3` only if it currently says Active, then confirm and return with `home`.
 2. **Check existing permissions.** Type `archive list`. Review any entries, then `home`. Existing grants can apply across chats. Check `connector list` the same way.
@@ -110,10 +110,10 @@ The editable install uses files from this checkout. The `dev` extra includes tes
 8. **Test it.** Enter `Reply with the sum of 7 and 5 in one sentence.` Expect an answer giving 12. Type `/box` to inspect the current model. Use `/home`, then `chats show` to verify that the chat was saved.
 9. **Resume or finish.** Return home, enter `agent` → `1` and select the displayed chat ID. Ask `Which two numbers did I give you?` To finish, enter `/home` followed by `exit` at the main prompt.
 
-If you see a model registration but no selectable chat model, check the task assignment and policy. If the model is selectable but the request fails, check that the server is running. See [diagnostics](OPERATIONS.md#troubleshooting).
+If you see a model registration but no selectable chat model, check the task assignment and policy. If the model is selectable but the request fails, check that the server is running. See [diagnostics](06_SETTINGS_AND_TROUBLESHOOTING.md#troubleshooting).
 
 ## Update an installation
 
-Close Sentience and [back up your data](OPERATIONS.md#storage-and-backups). For an installer-managed copy, check the remote in the install directory's `source` folder with `git remote -v`. Rerun the same platform installer to attempt a fast-forward update and refresh dependencies. If Git reports divergent history, preserve local work and resolve the source checkout separately. For a developer checkout, select the intended revision using your project workflow and repeat the editable install and `pip check` in that environment.
+Close Sentience and [back up your data](06_SETTINGS_AND_TROUBLESHOOTING.md#storage-and-backups). For an installer-managed copy, check the remote in the install directory's `source` folder with `git remote -v`. Rerun the same platform installer to attempt a fast-forward update and refresh dependencies. If Git reports divergent history, preserve local work and resolve the source checkout separately. For a developer checkout, select the intended revision using your project workflow and repeat the editable install and `pip check` in that environment.
 
-[Next · Models, routing and Sentinel](MODELS_AND_PRIVACY.md)
+[Previous · Overview](00_START_HERE.md) · [Next · Models, routing and Sentinel](02_MODELS_AND_PRIVACY.md)

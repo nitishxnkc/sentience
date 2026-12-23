@@ -1,4 +1,4 @@
-[User guide](USER_GUIDE.md) / 4
+[User guide](00_START_HERE.md) / 4
 
 # Activity and access
 
@@ -10,7 +10,7 @@ Sentience separates **collecting activity**, **granting file access** and **lett
 
 *Linux demo 00:49 - The permission reference explains all five flags. Choose 2 to register a path or 3 to edit a saved entry.*
 
-Use Archive when you want a file or folder to remain registered across sessions. For one document in one conversation, consider [chat attachments](CHAT_AND_FILES.md#choose-how-to-give-the-chat-a-file).
+Use Archive when you want a file or folder to remain registered across sessions. For one document in one conversation, consider [chat attachments](03_CHAT_AND_FILES.md#choose-how-to-give-the-chat-a-file).
 
 | Command | Menu alternatives | Procedure |
 |---|---|---|
@@ -136,7 +136,7 @@ You can also use ` to ` between two full timestamps. If the table is empty, try 
 
 - **Windows** uses the User32 foreground window API. Open `settings window` for the explanation. Switch between two applications for several seconds, then check `window all`.
 - **Linux** uses GNOME session queries with `gdbus` or X11 queries with `xprop` where available. On GNOME Wayland, `settings window` displays the Looking Glass procedure. Alt+F2 → `lg` opens it. The guide shows `global.context.unsafe_mode = true` and `global.context.unsafe_mode = false` in its evaluator. Enabling unsafe mode relaxes desktop protections beyond Sentience. Leave it off if you do not accept that risk. If temporarily enabled, restore `false` afterward. These expressions belong in Looking Glass.
-- `settings window` is an information screen. Use [daemon control](OPERATIONS.md#settings) to stop collectors as a group.
+- `settings window` is an information screen. Use [daemon control](06_SETTINGS_AND_TROUBLESHOOTING.md#settings) to stop collectors as a group.
 
 ## Ask the agent about recorded activity
 
@@ -164,4 +164,4 @@ The automatic history parser understands expressions such as “today”, “yes
 
 **Platform difference** — Windows accepts a case-insensitive filename match in a window title, including browser and terminal titles. Linux additionally looks for a recognized editor session. A terminal title showing just a directory or a filename may therefore give no match. If you have two projects with `main.py`, report the uncertainty and inspect the relevant window times manually.
 
-[Next · Skills, Boss and connectors](SKILLS_AND_CONNECTORS.md)
+[Previous · Conversations and files](03_CHAT_AND_FILES.md) · [Next · Skills, Boss and connectors](05_SKILLS_AND_CONNECTORS.md)

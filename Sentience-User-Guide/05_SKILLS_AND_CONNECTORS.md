@@ -1,4 +1,4 @@
-[User guide](USER_GUIDE.md) / 5
+[User guide](00_START_HERE.md) / 5
 
 # Skills, Boss and connectors
 
@@ -146,4 +146,4 @@ Check the title, date, start, end, timezone, notes and attendees in the preview.
 
 Use `connector remove` and check `connector list`. Gmail and Calendar share Google credentials while either is connected. To revoke account-side access, use the provider's account controls as well. Disconnecting cannot undo email delivery, calendar events or earlier data transfers. If a request times out after approval, verify the external account before repeating it.
 
-[Next · Settings and troubleshooting](OPERATIONS.md)
+[Previous · Activity and access](04_ACTIVITY_AND_ACCESS.md) · [Next · Settings and troubleshooting](06_SETTINGS_AND_TROUBLESHOOTING.md)
