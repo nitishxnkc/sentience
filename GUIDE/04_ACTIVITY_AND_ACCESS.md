@@ -1,4 +1,4 @@
-[User guide](00_START_HERE.md) / 4
+[User guide](../START_HERE.md) / 4
 
 # Activity and access
 

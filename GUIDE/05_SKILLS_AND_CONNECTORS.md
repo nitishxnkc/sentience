@@ -1,4 +1,4 @@
-[User guide](00_START_HERE.md) / 5
+[User guide](../START_HERE.md) / 5
 
 # Skills, Boss and connectors
 

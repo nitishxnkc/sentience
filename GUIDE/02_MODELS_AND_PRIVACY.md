@@ -1,4 +1,4 @@
-[User guide](00_START_HERE.md) / 2
+[User guide](../START_HERE.md) / 2
 
 # Models, routing and Sentinel
 

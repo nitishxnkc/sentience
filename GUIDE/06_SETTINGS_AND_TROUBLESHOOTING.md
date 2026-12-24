@@ -1,4 +1,4 @@
-[User guide](00_START_HERE.md) / 6
+[User guide](../START_HERE.md) / 6
 
 # Settings, terminal and troubleshooting
 
@@ -179,4 +179,4 @@ Reset is neither an uninstaller nor a secure erase. Settings, skill files, exter
 
 When reporting a problem, include platform, Python version, Sentience revision, menu choices, expected result and a redacted error. Replace real paths, account names, keys, document text and window titles with examples. Include the smallest sequence that reproduces the problem.
 
-[Previous · Skills, Boss and connectors](05_SKILLS_AND_CONNECTORS.md) · [Return to the command reference](00_START_HERE.md#main-command-reference)
+[Previous · Skills, Boss and connectors](05_SKILLS_AND_CONNECTORS.md) · [Return to the command reference](../START_HERE.md#main-command-reference)

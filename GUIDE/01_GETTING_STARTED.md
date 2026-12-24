@@ -1,4 +1,4 @@
-[User guide](00_START_HERE.md) / 1
+[User guide](../START_HERE.md) / 1
 
 # Getting started
 
@@ -116,4 +116,4 @@ If you see a model registration but no selectable chat model, check the task ass
 
 Close Sentience and [back up your data](06_SETTINGS_AND_TROUBLESHOOTING.md#storage-and-backups). For an installer-managed copy, check the remote in the install directory's `source` folder with `git remote -v`. Rerun the same platform installer to attempt a fast-forward update and refresh dependencies. If Git reports divergent history, preserve local work and resolve the source checkout separately. For a developer checkout, select the intended revision using your project workflow and repeat the editable install and `pip check` in that environment.
 
-[Previous · Overview](00_START_HERE.md) · [Next · Models, routing and Sentinel](02_MODELS_AND_PRIVACY.md)
+[Previous · Overview](../START_HERE.md) · [Next · Models, routing and Sentinel](02_MODELS_AND_PRIVACY.md)
