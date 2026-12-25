@@ -6,6 +6,8 @@ Sentience is designed to keep the user in control. Local files, activity history
 
 **Website:** [nkc-gh.github.io/sentience](https://nkc-gh.github.io/sentience/)
 
+**User Guide:** [sentience/START_HERE.md](START_HERE.md)
+
 ## Features
 
 - Interactive `sentience >` terminal shell.
